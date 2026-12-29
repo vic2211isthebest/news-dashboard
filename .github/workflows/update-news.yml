@@ -1,0 +1,41 @@
+name: Update Hourly News
+
+on:
+  schedule:
+    # 每小時第 17 分鐘執行（避開整點排隊高峰）
+    - cron: '17 * * * *'
+  workflow_dispatch: # 允許在 GitHub 網頁上手動點擊立即更新
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-hourly-news
+  cancel-in-progress: true
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest news
+        run: python scripts/fetch_news.py
+
+      - name: Commit updated news.json if changed
+        run: |
+          if [[ -n "$(git status --porcelain docs/data/news.json)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/data/news.json
+            git commit -m "chore: update news feed $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          else
+            echo "No news updates detected."
+          fi
