@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每小時新聞儀表板</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-hover: #273549;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 24px 16px 64px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 1.5rem; letter-spacing: 0.02em; }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    .btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      transition: background 0.15s;
+    }
+    .btn:hover { background: var(--surface-hover); }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1 1 240px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+    .search-input:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+    .pill-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { color: var(--text); border-color: var(--muted); }
+    .pill.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .topics-bar { margin-bottom: 22px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.15s, border-color 0.15s, background 0.15s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--surface-hover);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+    }
+    .badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+    .time { color: var(--muted); white-space: nowrap; }
+    .card-title { font-size: 1rem; font-weight: 600; color: var(--text); }
+    .card-footer { font-size: 0.82rem; color: var(--muted); }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>每小時新聞儀表板</h1>
+      </div>
+      <div class="meta">
+        <span id="updatedAt">載入中...</span>
+        <button class="btn" id="reloadBtn" type="button">重新整理</button>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input
+        id="searchInput"
+        class="search-input"
+        type="search"
+        placeholder="搜尋標題或媒體來源..."
+      />
+      <div class="pill-group" id="timeFilters">
+        <button class="pill active" data-hours="0" type="button">全部時間</button>
+        <button class="pill" data-hours="1" type="button">1 小時內</button>
+        <button class="pill" data-hours="6" type="button">6 小時內</button>
+        <button class="pill" data-hours="24" type="button">24 小時內</button>
+      </div>
+    </div>
+
+    <div class="pill-group topics-bar" id="topicTabs"></div>
+    <main class="grid" id="newsGrid"></main>
+  </div>
+
+  <script>
+    const state = {
+      data: null,
+      activeTopic: "all",
+      maxHours: 0,
+      keyword: ""
+    };
+
+    function safeUrl(url) {
+      return /^https?:\/\//i.test(url) ? url : "#";
+    }
+
+    function formatRelativeTime(tsSeconds) {
+      const diffSec = Math.max(0, Math.floor(Date.now() / 1000) - tsSeconds);
+      if (diffSec < 60) return "剛剛";
+      const mins = Math.floor(diffSec / 60);
+      if (mins < 60) return `${mins} 分鐘前`;
+      const hours = Math.floor(mins / 60);
+      if (hours < 24) return `${hours} 小時前`;
+      return `${Math.floor(hours / 24)} 天前`;
+    }
+
+    function formatTaiwanTime(isoStr) {
+      const d = new Date(isoStr);
+      if (Number.isNaN(d.getTime())) return isoStr;
+      return d.toLocaleString("zh-TW", {
+        timeZone: "Asia/Taipei",
+        month: "2-digit",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false
+      });
+    }
+
+    function getFilteredItems() {
+      if (!state.data) return [];
+      const nowSec = Math.floor(Date.now() / 1000);
+      const kw = state.keyword.trim().toLowerCase();
+      const seenLinks = new Set();
+      const results = [];
+
+      for (const topic of state.data.topics) {
+        if (state.activeTopic !== "all" && topic.id !== state.activeTopic) continue;
+        for (const item of topic.items) {
+          if (state.activeTopic === "all" && seenLinks.has(item.link)) continue;
+          if (state.maxHours > 0 && nowSec - item.published_ts > state.maxHours * 3600) {
+            continue;
+          }
+          if (
+            kw &&
+            !item.title.toLowerCase().includes(kw) &&
+            !item.source.toLowerCase().includes(kw)
+          ) {
+            continue;
+          }
+          seenLinks.add(item.link);
+          results.push({ ...item, topicName: topic.name });
+        }
+      }
+      return results.sort((a, b) => b.published_ts - a.published_ts);
+    }
+
+    function renderTopicTabs() {
+      const container = document.getElementById("topicTabs");
+      container.innerHTML = "";
+      if (!state.data) return;
+
+      const totalCount = state.data.topics.reduce((acc, t) => acc + t.items.length, 0);
+      const tabs = [
+        { id: "all", label: `全部 (${totalCount})` },
+        ...state.data.topics.map((t) => ({
+          id: t.id,
+          label: `${t.name} (${t.items.length})`
+        }))
+      ];
+
+      for (const tab of tabs) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `pill${state.activeTopic === tab.id ? " active" : ""}`;
+        btn.textContent = tab.label;
+        btn.addEventListener("click", () => {
+          state.activeTopic = tab.id;
+          renderTopicTabs();
+          renderGrid();
+        });
+        container.appendChild(btn);
+      }
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("newsGrid");
+      grid.innerHTML = "";
+      const items = getFilteredItems();
+
+      if (items.length === 0) {
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = "目前沒有符合條件的新聞。";
+        grid.appendChild(empty);
+        return;
+      }
+
+      for (const item of items) {
+        const card = document.createElement("a");
+        card.className = "card";
+        card.href = safeUrl(item.link);
+        card.target = "_blank";
+        card.rel = "noopener noreferrer";
+
+        const top = document.createElement("div");
+        top.className = "card-top";
+
+        const badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = item.topicName;
+
+        const time = document.createElement("span");
+        time.className = "time";
+        time.textContent = formatRelativeTime(item.published_ts);
+        time.title = formatTaiwanTime(item.published_at);
+
+        top.append(badge, time);
+
+        const title = document.createElement("div");
+        title.className = "card-title";
+        title.textContent = item.title;
+
+        const footer = document.createElement("div");
+        footer.className = "card-footer";
+        footer.textContent = item.source;
+
+        card.append(top, title, footer);
+        grid.appendChild(card);
+      }
+    }
+
+    async function loadNews() {
+      const updatedEl = document.getElementById("updatedAt");
+      updatedEl.textContent = "更新資料中...";
+      try {
+        const res = await fetch(`./data/news.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        state.data = await res.json();
+        updatedEl.textContent = `最後更新：${formatTaiwanTime(state.data.updated_at)}`;
+        renderTopicTabs();
+        renderGrid();
+      } catch (err) {
+        updatedEl.textContent = "讀取失敗";
+        const grid = document.getElementById("newsGrid");
+        grid.innerHTML = "";
+        const empty = document.createElement("div");
+        empty.className = "empty";
+        empty.textContent = "尚未產生 docs/data/news.json，請先執行一次 GitHub Actions。";
+        grid.appendChild(empty);
+      }
+    }
+
+    document.getElementById("reloadBtn").addEventListener("click", loadNews);
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.keyword = e.target.value;
+      renderGrid();
+    });
+    document.getElementById("timeFilters").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-hours]");
+      if (!btn) return;
+      state.maxHours = Number(btn.dataset.hours);
+      document
+        .querySelectorAll("#timeFilters .pill")
+        .forEach((el) => el.classList.toggle("active", el === btn));
+      renderGrid();
+    });
+
+    loadNews();
+  </script>
+</body>
+</html>
