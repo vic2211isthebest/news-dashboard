@@ -20,6 +20,11 @@
       "id": "finance",
       "name": "財經產業",
       "query": "(台灣經濟 OR 央行 OR 股市 OR 產業趨勢) when:24h"
-    }
+    },
+    {
+      "id": "Puma-shen",
+      "name": "沈伯洋",
+      "query": "(沈伯洋) when:24h"
+    },
   ]
 }
