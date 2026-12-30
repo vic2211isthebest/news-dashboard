@@ -4,6 +4,11 @@ on:
   schedule:
     # 每小時第 17 分鐘執行（避開整點排隊高峰）
     - cron: '17 * * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'topics.json'
   workflow_dispatch: # 允許在 GitHub 網頁上手動點擊立即更新
 
 permissions:
