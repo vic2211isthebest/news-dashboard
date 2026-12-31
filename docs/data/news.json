@@ -1,17 +1,38 @@
 {
-  "updated_at": "2026-12-31T18:55:23.234759+08:00",
-  "updated_ts": 1798714523,
+  "updated_at": "2026-12-31T19:51:31.116016+08:00",
+  "updated_ts": 1798717891,
   "topics": [
     {
       "id": "taiwan-policy",
       "name": "國內焦點",
       "items": [
         {
-          "title": "劉建國率隊赴行政院爭取交通與產業雙升級",
-          "source": "臺灣導報",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q0M5cHlqWE5jWTdhajVzRUNuUy1uOThoODJMRHZLOWU4cXh3S1F6TDIwTy10SGtnUDJkVW1vUDZyU2Q1T2hUYVVZX1ZOSEpiZWQzYw?oc=5",
-          "published_at": "2026-12-31T18:43:26+08:00",
-          "published_ts": 1798713806
+          "title": "災防法修正案初審通過 防治措施等列附帶決議",
+          "source": "原住民族文化事業基金會",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9IYldOd0F5QjJUZ1JTQmY3MzZhSFYtVk9kYzJuUG13NXRMWEFKcDJpVEE4T1M5VjdkRzdRSXhLbGJEdWVlelE?oc=5",
+          "published_at": "2026-12-31T19:11:00+08:00",
+          "published_ts": 1798715460
+        },
+        {
+          "title": "MyData資安事件 綠籲行政院建一站式服務協助受害者",
+          "source": "經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTR0ZXX1lSRzF5bE5kSXM3dTczbWpfRDZYdzc2bXl1RkpIU0R4UlhuM0l4WERLVUZEdnJLTnAwUzdTbjFiSWtLc0ZQY1dkNUtJNTQzbS02UU5nQdIBX0FVX3lxTE4zcGVqbmVkdFpWSXFNVDhQTU42RGp5ZmN0RkdkaDlXWWtVdW5HYkdQOXJjU3JjN25xcGlyWEZJcl9hOFJjZXZKVTA2Y3BCUnJRVFJqclNJRS13QWNNZkdv?oc=5",
+          "published_at": "2026-12-31T19:01:02+08:00",
+          "published_ts": 1798714862
+        },
+        {
+          "title": "台中市長何欣純赴行政院會提台中建設需求 爭取中央支持捷運與機場擴建",
+          "source": "蕃新聞",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ZE51VDQ4R09JZ3EySHI3Y1hKQWloWTFucWxqVTdjZHV1T1F3ZnZoNHh5UzNjZXctMnhrUkxoSkUzUFpKaVFTYlBJUzMwMDY3R2c?oc=5",
+          "published_at": "2026-12-31T18:55:59+08:00",
+          "published_ts": 1798714559
+        },
+        {
+          "title": "MyData驚爆45.8萬戶個資外洩 江啟臣促行政院徹底究責",
+          "source": "自由時報",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkOHdTMkItbm5qR2tNS2dPYzBNSmo5b19jeDBTekFQSU56ZDZDeE1pY0VDQ0ZLakQ4OUktSDd2ZE5zanN5emd6SWlGYWxWOHowNUJrcFpRRjA0UmhWWER2MDNkOWJIQVNLNVHSAW9BVV95cUxPUXFIYVlEcWdHYl9KQlpoTTlKVkVscHh3SkRNNVZnRTFqX0NkTTRuMS1TRTNPUHc0cXlxb05wQms0VHlTLVRwX3ZmeG1MU1JYaDlMckM1X2pMX0tlMkZ5VmZMMXBzNXY1Si03cF9yYjQ?oc=5",
+          "published_at": "2026-12-31T18:54:10+08:00",
+          "published_ts": 1798714450
         },
         {
           "title": "雲林縣長劉建國率隊北上行政院爭取交通與產業雙升級高鐵明年大幅增班、環球科大拚明年3月底前掛牌轉型「AI無人載具新創產業園區」",
@@ -98,6 +119,13 @@
           "published_ts": 1798709974
         },
         {
+          "title": "林宜瑾請辭立委 立院證實：辭職日1月1日生效",
+          "source": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1NWctWmJ0V1BycVhESjhyY29YeTNCNmt4WnYzRVBiVjY4LUR6TFZqX2NvU0FiMml0MUZBMEVSMWNVWS1ZV1FaSUk1R1U3Z19l0gFWQVVfeXFMTXA3WTY4cjN1bzdid1VjejRpX19vZTBtV2lNQUU4ODA2OXBsRUNDY0RnTHY2cXlsSUV6a0IwOVFzUnVDOWZ0cVNrVHp2cXJLM043ZWxrd3c?oc=5",
+          "published_at": "2026-12-31T17:38:38+08:00",
+          "published_ts": 1798709918
+        },
+        {
           "title": "何欣純赴行政院會提建設清單 爭取中捷路網核定等多項建設",
           "source": "Yahoo新聞",
           "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxQZFhnVWtZZFBIOHozczRCQzc5ZGRWZ2Q2Wk10WHR3WW9jbG5WWHNqcW1fQU9KZFF4aGxhcE9fMDZodUFMNlVjSGZ5ZlN2Sm1sRVFpVzJMMUdZdjdiR2JOTVhMdUFXMHRtMGNwZHNPQ1RzckZrWW1ZNnFQZXJvV2dzXzNWLVB3M0gtVEhjU1E1X2JPTE13bWtWdHJkY1FLUXBZNXZ6VkpRTzdYWHVsYkFRM21pWDV3SWZUY2JwdDdDOHBkTklpOXZtc2RHdlktSDJBa0xjN2JsTGozN1h1MTV0bjd1dHZKWnhTUzZOUS14R0JKQ2liZzhTMkJRVGNSRlM0ZTZnc1hreVBWd1NyaWg4T1FFcjhSMmhOY3JCUEloLVhZTlFwRjZOQkNTeU1aSk5JNUNGNzI5R0Z5NDZjMzdiZl9rY3hzcGM5X19YR1JPYnpISDV1emMtMlREYTZIdS1BbU05ZEhuWkw3RDdwTVNhVHZydWFqcEJpYWpRSzlaaVd1UVVvUHlaWkpsVnQ?oc=5",
@@ -117,34 +145,6 @@
           "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KRU5JbktsUVhMWE52OXQtRENpS1lRcGlvWnFBeF8xS0JqanNiQkJyNGl2MGcyRkNjWVZPOVIzOGY3ZjFkU3pjN25fWGtBNV9vV0kzeVhWSXNVOXFsQVHSAUtBVV95cUxQcFRueC1CWDE5R1l5OHZUUkNSNkxnN25wb1Rnc1dUNmtLbzY2b01SdmlxNE5mWE5zZC1xMFpXWVQ2UG4xcUk0OURHUEk?oc=5",
           "published_at": "2026-12-31T17:30:00+08:00",
           "published_ts": 1798709400
-        },
-        {
-          "title": "何欣純帶「清單」出席行政院會 爭取建設項目曝",
-          "source": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOWjdHYmVXOHU5XzV0MXVGdXJObzZKTHNldl9udjlTTkFIbS1YYXk1b2ZHQUVSU25tLVRzS2Rqb0hXd080MHpqQ3I4SzRGNFd5Zmh5dHU0TGp2QUdiN3lrcGFvdGVFeW1oclNWT3VybUstcThaUjlRX1o4N2VHRlBxcENkWi1BZ0V6VVo5cXQtWUlqWEo5anBUUWNLNVQ2eFFvaUpyZVZFQzRQTVBqQTNZdDE0cVU3a2Y5OW9YLUZnNkxXWnVwajZjOExTWjhQcGwtb1A0cXpxRlJfQ1dBVEpsbUg5RWVDQ1MyVnRTSDdQenlKeVdXUldQNDFUTmxwWVlSbkxyZ3ByRmpqeGtFTmpnaDdMaG93dXlFUnRpcnJ6cTRJTG9iUXR4NllKQjcwUXJ6Sjc0RmxZSUV5R0U?oc=5",
-          "published_at": "2026-12-31T17:22:48+08:00",
-          "published_ts": 1798708968
-        },
-        {
-          "title": "上任台中市長後首度出席行政院會 何欣純向中央爭取捷運、機場等建設",
-          "source": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50bmEzWEFoVGdZRDdReXRUczh4WEo1SjB4cF9ZUHZMQVptZm9HM1hYbjdfQ00tYi1QX25YOXRXS2xIM215ZTh1QzlIVEpOcGdO0gFWQVVfeXFMUEtaRERLTDhUVm9pOFNnYnhkeGJxR3J6bmxPYnJDbU5QMnFKeDhSUHp0NEUxZnRJNlRWY0poOFhScThXbE8zamFkNjd2UlU1VW8tay01N0E?oc=5",
-          "published_at": "2026-12-31T17:20:40+08:00",
-          "published_ts": 1798708840
-        },
-        {
-          "title": "何欣純出席行政院會 盤點7項方案",
-          "source": "臺灣導報",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80b3ZEXzdqS2ladG1OeUhQcGR2TGZUWW1ZSUZrTnRZX0lhTmNnR1BfTURlT2tmMmJRS3BXeVZHbXFtakdsN3l3NzJ4cERwY2lHd3kxbg?oc=5",
-          "published_at": "2026-12-31T17:16:52+08:00",
-          "published_ts": 1798708612
-        },
-        {
-          "title": "瞄準高雄未來十年建設！賴瑞隆行政院會爭取軌道、治水經費加速大南方崛起| 徐炳文 | 地方新聞",
-          "source": "風傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KUEdTN20zUmRlaDZVNlU2RGtuVzl6bG9FU1BSWGc3cW5ETk80QWhmVk9Ia2xXeHFXMnl4Y1dzQjB3RXJxbTU5anBWZjRxdw?oc=5",
-          "published_at": "2026-12-31T17:14:00+08:00",
-          "published_ts": 1798708440
         }
       ],
       "error": null
@@ -153,6 +153,20 @@
       "id": "world-security",
       "name": "國際政經",
       "items": [
+        {
+          "title": "陸海警赴台以東海域巡查 台海巡署批營造管轄假象",
+          "source": "on.cc東網",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDNUT0YwRXpfZk9zcktxbmx2U2kybHE4NVdaOXQzRDNlS0lfNC1UdFNiNWhNSnVSTzl1Q3prWS1mUnZ3WllnU1owRjFieGt6MkViQmFKWTZhbGZzOVdIb0N3S2dDVU12LUNRUVFva1B2STVYa19yWElFeDlFeW5fbVlaZWFFYkpOQTdN?oc=5",
+          "published_at": "2026-12-31T19:03:54+08:00",
+          "published_ts": 1798715034
+        },
+        {
+          "title": "南南論壇》穩定-發展-突破：台灣必須訂定自己的「台灣版印太戰略」",
+          "source": "自由評論網",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxYWU3TTZ2QTBlVzdMMXA5Y2dzSzZpT2Z1VGMxbTdCRzJJWTl0NVc1emRzbkJNdk5DWkprRUpYcnNWWTJjX0JQNmNrN0F5Z1ZxaGljR2JRa2ZiX2RRNktoT1VB0gFnQVVfeXFMUGZLTUZfdEw1UF9ydnAzNGdNNjZpSDdHd0dSSVpXS1dSeDMzNHc4WDBIbk5DN1FXQjhxRDFzMVRZZ19RQkFudnp1VmctR1lkR3RVdldQeWxCb091MWhVUGdoc2ZRa0k5aw?oc=5",
+          "published_at": "2026-12-31T19:00:00+08:00",
+          "published_ts": 1798714800
+        },
         {
           "title": "美專家分析2027中國局勢 接班、AI、美中對立、台海問題將成關注焦點",
           "source": "Newtalk新聞",
@@ -164,8 +178,8 @@
           "title": "《Taiwan Talks》深耕國際議題 拓展全球影響力 | 青年日報",
           "source": "LINE TODAY",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GaWwxSy05X2lFcVpNVXpxSEFOdEx5VTljdjVoamhFNXNvQmk4QkxHU2tURWhPdnhiNS12RXpJY2VEVEo0QzY0WWhHSnZnMEhQX0FBV1lR?oc=5",
-          "published_at": "2026-12-31T17:50:58+08:00",
-          "published_ts": 1798710658
+          "published_at": "2026-12-31T18:16:45+08:00",
+          "published_ts": 1798712205
         },
         {
           "title": "記者編輯部| 【梅花評論】川普簽署《豪豬法案》對台海局勢的影響",
@@ -217,11 +231,11 @@
           "published_ts": 1798697184
         },
         {
-          "title": "川普簽署「豪豬法案」 外交部：有助提升美國對台軍售行政效率",
-          "source": "Newtalk新聞",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SclIxNVI4MHlmejNKVFZjR2JJZVc2a25iMlpSVG52REJHSnRQQmVMeG82el8wQmpFRmt3LXFkcVI1WkxOOFpObTU3Mm1LNnYzY2hNUHk2S3FkajA?oc=5",
-          "published_at": "2026-12-31T13:40:48+08:00",
-          "published_ts": 1798695648
+          "title": "川普簽署「豪豬法案」 外交部：有助提升美國對台軍售行政效率 | Newtalk",
+          "source": "LINE TODAY",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xLWxwRFkyQjZoN0FlZURMbTFvNWh1cThtMzd5MDV0MGZ3SHUwdmZlWUdrMXhrdnVjTy1yS3B0UzFWZ3VmT213RGJ5T1c3NTU3dGdiZlJn?oc=5",
+          "published_at": "2026-12-31T13:41:01+08:00",
+          "published_ts": 1798695661
         },
         {
           "title": "台海開戰若導致台積電供應中斷，衝擊有多大？美媒引述報告：美國GDP恐減6.6%",
@@ -278,20 +292,6 @@
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRZmV4T1JCRGp6b3R1bG9LRHRvaGM1SU5CZWVyRlE4UXFzbzFNcXBMTzlUNGFsRm50cUN4cDIxdWMtS2NPVE5KUmx0WXVMOWxuOEpTaG1DeVdzZnA3OGlJc1F30gFnQVVfeXFMUEFjMU1QcXVXLWg1TF81VEduTURQTkNmM21VU1hXcFpJeEdHY0R5ZEpGMDg2ZEx6V2daWFpBeEZKRWZJajh0VEh5eGlvZS10SndfR1A2Qnlicm5pZ1RlblJ5eEJpZ0RLcw?oc=5",
           "published_at": "2026-12-31T09:43:00+08:00",
           "published_ts": 1798681380
-        },
-        {
-          "title": "整理包／2027年股市月月有地雷！8月當心台海風險| 全球財經| 全球",
-          "source": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBweDNudmNpWldWN1JVU0tDbll4YXFFOU1zWFFxWjYxRG1XSFFBUTFZUzVTaDVPRWNJRkRkTW95d2RZTkwwQnBoMmtqSjYtUjBZ?oc=5",
-          "published_at": "2026-12-31T09:10:21+08:00",
-          "published_ts": 1798679421
-        },
-        {
-          "title": "各國怎麼報導：川普言論引發台灣對美國政策轉變的擔憂",
-          "source": "The Taiwan Times",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEdqZ3J1MzROemM0TVl6enNTcFJXa3J4QTY1TlNmbUJUSFloeFYySjlYVHJHbDNVYXNLeGNCdzF3WmdPY09rUi1tQUNVYS1mN2dMZkV5XzM4MlYyYXlNZmM0YmJlcURMUE1yT0xZRXZ0ZVBCdE9ZQXppbnlHWDV3ekxvcno4M2g2NmRTYWc1bjNRTU9Ibi1NVmFCWkk5MTMxZHA4R2ZEZ2pCdXdJ?oc=5",
-          "published_at": "2026-12-31T07:56:08+08:00",
-          "published_ts": 1798674968
         }
       ],
       "error": null
@@ -300,6 +300,69 @@
       "id": "tech-ai",
       "name": "科技與 AI",
       "items": [
+        {
+          "title": "特斯拉、OpenAI 都要蓋晶圓廠 台積電的角色與定位怎麼演變？ | 產業熱點 | 產業",
+          "source": "經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rdlYzTnB1bGxfTS1nZ1VRbVJCMTJZMjRENHJIV3pfUzlSVlNFRFRmbDYxV3F1R2d1SXNBd2JpNUFyYTBldjdMbmE3TXBGdVNPNTZuT3hPR0IzUm00bHliRlE5MjZDaFQxdlJEdHUxRkZESVFpdDNoZE1mVkY?oc=5",
+          "published_at": "2026-12-31T19:49:20+08:00",
+          "published_ts": 1798717760
+        },
+        {
+          "title": "微軟砸百億美元插旗 葡萄牙AI資料中心投資迎爆發期",
+          "source": "Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQUzZRa3lEYWU1M3pvTGt3ckFTRVpWUkFoQjBBX3JmLUZxcXFhV3lkQzMtXzU2cjZncjNqZFNGdE1yU1VUVmdoOWFlRXBVcXlvTG5xbzRXZ0htejk1TnBOSXdLSWJCWFMtaVROQkd5ZmI3Zk42dXZxNkhhOERuaFUwbS1lRjhfc3RWZjdUODA4S3lzd00yenAwLVQwNGR1aG9FWUdlT214ajI0VE9lYXc3RHdRTnVsd004ZS1LbUx3andEUEVGY0Y1MFJBa09XeXdoTFR1MkF2U3RxLUVQOTRkTGNvcmZrR1BmUVVlb0N5T09zbE1aX1RKUV9LVjFLcmdyeUtoenlpTDhMaWhQYW1oYVMwOFNHTUlaLUlRTEZ2TmlBb21Nc0ZtbXF3UUhxeEhQWjJ5ZDhqdWRfTzF0NjIxQXg1MzJZaTVGNFhzbF9DY0ZLMDc1Y2p6RGNZT1Y0TXl3TlNqcTRNSQ?oc=5",
+          "published_at": "2026-12-31T19:39:50+08:00",
+          "published_ts": 1798717190
+        },
+        {
+          "title": "超圖軟件：2026年新籤涉AI技術/產品訂單1.7億 同比增長47.5%",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5di1QXzQ5ODJSNmJfWWFQUklWS3dOM2hXMVIxNEpGbjVIMUdOV0NTMG5HdENaM013OXVnN1pvS1EtTFBxLW8wbm1PcDdobGstUnNUY0JHek5IMGlYdW9zR3lTTEFVbHJRaUE?oc=5",
+          "published_at": "2026-12-31T19:21:57+08:00",
+          "published_ts": 1798716117
+        },
+        {
+          "title": "超圖軟件(300036.SZ)：2026年新籤涉AI技術/產品訂單1.7億，同比增長47.5%",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55VFFiNFl3MkZVVlRWX3NXanlRT2oxR1RBWTNqcUNsNlhwX1V5NWp0LXE0amRBUGFSWk82LUZkT25Ja1IweDg0UWVBZkw4bGgxaTBYTUlrVTN3UnJHT25keFJSRTNhUDE1X2c?oc=5",
+          "published_at": "2026-12-31T19:19:24+08:00",
+          "published_ts": 1798715964
+        },
+        {
+          "title": "日韓台封關 AI狂潮反轉？台股交易人數驟減",
+          "source": "新唐人亞太電視台",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNbUpNejBDM0JoZVVQdGluNUpTZkNpSk1FSFlGSGI0R2FQc1pWOU9Cek43djJtYWY2SHcyMWtROE5hZVh3S2laUGt6VWlQTEV6TDRfMzFyNjNyYkg1elRGR0hqNWc2M1U3N2FLdGY1UTFDTVBYRHdid01HajgyYjlsTDVZNWpGbW9qSkR1bG9FU2k2S3ctSmp1OFktb0tZT0RBSG5vQTVTc3JHNXVzLWJLUGVXYmljYVVNTlUwdGRZX2lnNFVYNEFRV0J6VFBKckxYOEJMYy1XOEhsU1dMdmx0eTRDWXk3REcxb3V1Qm9MbkYyS0o3TkxkVGVxUWtScjlNTGN2al9HSEs4MnpDc1RuakJQQUFCV3RfZUE0VEdNSnRxeURGLTlMang1X1BjMmVVZ3hZVm1qaFBGOUdpTWZLV1QzSVY?oc=5",
+          "published_at": "2026-12-31T19:19:18+08:00",
+          "published_ts": 1798715958
+        },
+        {
+          "title": "奇安信(688561.SH)：AI安全相關產品的收入佔公司營業收入比例較小",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUelRFZTZJc25iN3NOZ1psZ1l6SVJSWFZSYmU2ZUk0N0syTkJ3cmFTX3JCWWJiSzNBM05ZQ0xXc3dickxLbVdVV1h6akwwVHpYYlVjaU1pbGpnb3NQUkQ5U2w1elhkLWNOT3c?oc=5",
+          "published_at": "2026-12-31T19:10:41+08:00",
+          "published_ts": 1798715441
+        },
+        {
+          "title": "〈2026封關〉AI滑軌雙雄獲利大增 川湖年漲65.3%一度登股后",
+          "source": "鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yblJCYlktQUpOQWtKQ1ZhUEszUHFwSFgyM01NMV9vM3dvRERBMllqTkt5aXpVUm9JQXJDVC05VmVSbFJXc1FUd3hFWlN6aFk?oc=5",
+          "published_at": "2026-12-31T19:10:04+08:00",
+          "published_ts": 1798715404
+        },
+        {
+          "title": "買0050、台積電太無聊！ 他想找「拚翻倍ETF」網推這檔：外資瘋狂來回掃",
+          "source": "Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPejZjaU5QdkxmbVB3R0UtMjh5dmp0MDhjNHFWTHB5ZjluN3B5Mi1kOHpLdlFKa1ZiN2xEM1I2QWxHM2g2Q3Rta3ZlZEhVUmpfWXNnVHBMcHh1czZCRnhFLUZQdkJDaEU5TlpvWG5YZW4wX29PNDNtclNicERwRXZmYk1vMHdfOUpUSGVLd1B0TmtvOWVsVW1TLWtvclQxblkwUmVYVVVoelkzRG8yUmJFN1kzdUoyY1ZYMU1LdkhFU1FfOVIxVTlpZVlIaDZFRlR6M1pUQnl4YlRfcEZvUlQzUk1USHdseUhRTDZQLXZYY1lId21FdWFGbU9sRFdpZXFMNTlDTUhHOFpxWklNUGxVVi1wSlJ2RW1FUlRMX3J0Vzc5b2luRXlJQTJsOGZZWC1zUE9XMTBn?oc=5",
+          "published_at": "2026-12-31T19:05:00+08:00",
+          "published_ts": 1798715100
+        },
+        {
+          "title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
+          "source": "iThome",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9za050dUkzZGpqOHA4QnNxMWMycnNubnhuUXBYeTZFTFhwYjF6UVFXZDJjUXRaRVN1SXg4MjJTLVFMaTdISWNJMzJ0SG1xdw?oc=5",
+          "published_at": "2026-12-31T19:01:02+08:00",
+          "published_ts": 1798714862
+        },
         {
           "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
           "source": "鉅亨網",
@@ -315,25 +378,25 @@
           "published_ts": 1798714065
         },
         {
+          "title": "聯想在中國推出AI電腦P7，搭80GB記憶體僅30W能耗可執行125B模型 #NPU (255283)",
+          "source": "Cool3c",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DajNGTGI1MkZ3dWlZb1lZNGlpTzhKQTdxeEJrVUtPcTB3Ym9oLWtpZ1dNOFo4a19NTEdwbVZ6WGNSSnFGTHluYkZtYWVLQQ?oc=5",
+          "published_at": "2026-12-31T18:47:01+08:00",
+          "published_ts": 1798714021
+        },
+        {
           "title": "AI 橫空出世 數位消費版圖出現變化？ | 產業熱點 | 產業",
           "source": "經濟日報",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUzRLLTJDcjNWZ0hVNVUwd3RibjBncWFRVVhrRW1HYnNkN2RQLWdCRXg1V1V1WlZyWUxrOUNHdWtiSWhkZUtaemV5OFFqNDdaRkZFdm9nSER3MVQ2eHMySU5YaWxoSW1QZ1kwN1hnNk5KeGtFUDNZ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HS05VTm9oVnlNSkZnNU1Mc3dGcW1TWklXdkt0WUxlN0xJMkJXYlZ2eVZQWndRZVBNWS03dGFWV3F3M0ZvNnpIRG9iTFpId2w4ZWtaNE9XVzhkZw?oc=5",
           "published_at": "2026-12-31T18:46:59+08:00",
           "published_ts": 1798714019
         },
         {
-          "title": "台股ETF年度績效十強出爐半導體包辦前五名、主動式全軍覆沒| 存股族愛ETF | 股市",
+          "title": "台股ETF年度績效十強出爐 半導體包辦前五名、主動式全軍覆沒",
           "source": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTDRRY3NwODJNUUFWZ2lhbUR5ZWFzRlVaRmdrZG9tT3FfM0NjVDBrTjdPcXRIbXJtZElmMVBrZGhRZW1OWjF2OTVFMEVhVEduU2pF?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTDRRY3NwODJNUUFWZ2lhbUR5ZWFzRlVaRmdrZG9tT3FfM0NjVDBrTjdPcXRIbXJtZElmMVBrZGhRZW1OWjF2OTVFMEVhVEduU2pF0gFYQVVfeXFMTWt5OWJNMGlLODd1Z0Z5ZENtSW1YbUxPT3FaTTBrVmVuUnNKa0ZXdTcxSkNqSzN2YXhFdXNvN2lua19sc1cxWXRnR2xUaUg0NWFKNUNYZHFKRA?oc=5",
           "published_at": "2026-12-31T18:45:44+08:00",
           "published_ts": 1798713944
-        },
-        {
-          "title": "醫療AI如何創造付費需求？台大團隊挑戰「癌王」，找出連醫師都看不見的腫瘤",
-          "source": "天下雜誌",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aZzJYUXVSWXpnQ2tzdUMxV0k4cGo2SmJ6OHhqMDFXcWQyU2IxOVRDMEExRjlzRHlaTTdtYmJyMEN6U0R4bUdkNDI4c3NzZw?oc=5",
-          "published_at": "2026-12-31T18:45:36+08:00",
-          "published_ts": 1798713936
         },
         {
           "title": "【即時新聞】華碩列高填息ETF攻擊端指標，AI伺服器助攻靜待台股重啟攻勢！",
@@ -341,6 +404,13 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZjlvYjZoS0NyQlNFWkd6RHdNeDJ4eWZVUzRCZVloZ1lJWFc3MzU4MktSQjdLOEdzNGRSSFl2Ukp5OF9fdTZOZTBIRVJSQ2d6V2llbm5FallxNFVEX3ZMQllhZXp2ZVBDOEZhM0QtVWJIaGVSNWFDSHNPUGZOVjYzems0SWtvcHFUTmhmcHU4RWg?oc=5",
           "published_at": "2026-12-31T18:41:54+08:00",
           "published_ts": 1798713714
+        },
+        {
+          "title": "洗澡也能賺AI財？ 新款熱水器塞進「雙RTX 4090」 出租算力每月估賺2萬",
+          "source": "Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxOUE1iSGV4UGl6eldPSUZ0RTJkSUd4NzNpNmJ2aDNfTDlGOXJfME14bjVkRmo1YXpGMXRFdHMwb2NWRGZMVGxvNDVNYmthUTZkZXdRNmJrc3lNeWhvcENyeUVza2Z1QjVyNEMtSjNacGRLcGZJUnF1UWhBWThNQUNXTjRnUjdoTnNiMl85WGRYbmh6b0hWOTVtNHlVVG9OWklBOUMyOUpIN2Y4aG5VY0F6N3BTVVdEWjhRTzVVTnNIYm9DUU1PMEJYQ1VEMEh5cmhEaTBaYzJic0FLQ3VMNHhBMTFOUU13Y1k3MTVKMkN6VDVZaGVaSV9GN3Axc05PVnB0QjdqR3EyTEpJVXB4dkhzd1BFMThnSWQ2UWp1NkVPTDFzYW9RZWZETnhnRzhIWkEzZXZXSkM0UXNaS1JWTjE0MXdRbGdpYnhZZzRPNkJ4NER4OGpmXzl6SE1fOTlPbkxPZW9rSFpMWXJyOXc4VlRYbkswYnJaRTRlYVduZGJsa2xYQQ?oc=5",
+          "published_at": "2026-12-31T18:38:00+08:00",
+          "published_ts": 1798713480
         },
         {
           "title": "高盛預測亞馬遜AI營收2028年達1370億美元 超AWS 2025年總和",
@@ -369,76 +439,6 @@
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmM5TGNfNXJoa0tFTDVleHp0VEZGQktPUzJNU1BQR3owQkNBOTF3SU4ybWpKYzZHaXY3TVRlNlpUS1EtNXEzS1ZiejNtYlFpeXpWRzBOazZJRXBsTk5iLXo1VHJTdGxIeE5Gd3BIM28tRW8yMUJ1SXlzUUZXZHZ4SVBISEF1NzMzZkh3Mw?oc=5",
           "published_at": "2026-12-31T18:18:42+08:00",
           "published_ts": 1798712322
-        },
-        {
-          "title": "亨鑫科技(01085.HK)K)附屬因出口管制終止半導體設備採購合約",
-          "source": "TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hcTY5VEZ1WV9XZVRjNmtfRDMxMzN1bWx5NEpXSXF2X1N0OWxRaS1OUlJ4Yk9ZTzV3MjJWZWYxV3Q4bDBlanFJVFItblo5dEs2T010QjZnTDNhbVVTT2ItQXdmd0lfMUR0RlE?oc=5",
-          "published_at": "2026-12-31T18:17:19+08:00",
-          "published_ts": 1798712239
-        },
-        {
-          "title": "AI換股接棒資安領漲！「這檔」單月飆破9%奪美股ETF冠軍 甩同業近兩倍",
-          "source": "三立新聞",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hb29Tc25QdGZOdWRDclhfVXlDSXB6OGRjR0gwMHhETHFMV1pLYTJ2dU1USnp4UmZka2VMNHY1bTVfc09FMnRfRHpQaw?oc=5",
-          "published_at": "2026-12-31T18:10:46+08:00",
-          "published_ts": 1798711846
-        },
-        {
-          "title": "〈2026封關〉網通廠AI、低軌、資安三大引擎齊發 智邦漲停封關年漲58.2% 啟碁飆190.9%",
-          "source": "鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uRFJXbVhQWVE0NXpTOHhTaHVOaldJd1lBdTNTcDYwU2VjbU81ZnRnRGxJNmxRU2MwY3IyQkNwRkFueVhGbjNCSVFsSWJUNlU?oc=5",
-          "published_at": "2026-12-31T18:10:04+08:00",
-          "published_ts": 1798711804
-        },
-        {
-          "title": "2027年AI失控恐攻入資料中心？微軟AI執行長示警：資安事件激增，關鍵基礎設施首當其衝| 魏鑫陽 | 財經",
-          "source": "風傳媒",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RUDRpV0FYb0pLajR2M0t2eDRsc2Z2Y3RHSmlpYmlWRi1nOHBlMjAyRlpVRDRnNlNPSVpfQ1cwODVQVktXTFNNMTM4T3YyZw?oc=5",
-          "published_at": "2026-12-31T18:09:00+08:00",
-          "published_ts": 1798711740
-        },
-        {
-          "title": "地緣政治與AI疑慮環伺亞股2026年封關中港台日韓表現不一| 證券",
-          "source": "中央社 CNA",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LWEx0REdHUFNJN3NtWV95SW1ZRXZfYm8yQnlCUFFoWklCNUkybm45czQ2UElfa0JXVzBzS2o2WW1Ud1VjZE5Db0NKa2VaUjVObWlUbGhENlFKZ3R2ZGc?oc=5",
-          "published_at": "2026-12-31T18:04:00+08:00",
-          "published_ts": 1798711440
-        },
-        {
-          "title": "【美股快訊】2027年別只盯著AI！醫療股獲利看增22%，這4家公司有何成長機會？-莫紹晉",
-          "source": "CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HekpFSG5RMlRIRmtnWUVhRlN0bF9Zc0xkZGpPYkNKV2JISURCMlB5bkM4REUtMDZVc0tnc1llWXNaaTBXSTlsbzFaVTZKQnpmSXZCQU8yMVFPOVRzbTlSNFlQOHcwRUdMdm0zV1Rpc0RNNVRmbTRwT0lJVQ?oc=5",
-          "published_at": "2026-12-31T18:03:41+08:00",
-          "published_ts": 1798711421
-        },
-        {
-          "title": "駭客操縱AI回答散布詐騙 逾300家企業遭偽冒鎖定",
-          "source": "商傳媒 - SUN MEDIA",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNeXlYZ0hILWI1cmhhSU1wU3Q3c1N4ak9CdUVIX3lET3l1eUZuTDMwNW1qdzEwLUp2SGl4TU51U0NqWmRON3V5UmcwMFBMN0pqTDdvSXA0YlZTUWhKQXB6UVRNcGZtV0U2Y28zLUs4bVdxOFhhVHRqQm1JUTk0bVdoMzFOcmdLZlB0Ynh0Vmd1YWVPMEVnVmkxT2xyUnBEbDQ0M3JFd3k0UU1jRk1TeUR3UzQzX0xaMGRKNHNxd2VLRERYeDlMbHFCYml0VldmLUxPV2lEMTE3dnVMdW0yUk4xVTlSbnpHNFJCU25fTjRGaEY5bGN4UmhJTk96RVBWZkd1RnFUWGR1ZG1BbHB2SmNJU2V2cDUwRjZmT05fejdZbl9mTkhnemZSZnRCY2FEOG1TYmZ1aEVlRVZSUGhIXzhKdzZZb1NtcGdfakh3VkJGZVVEQQ?oc=5",
-          "published_at": "2026-12-31T18:03:36+08:00",
-          "published_ts": 1798711416
-        },
-        {
-          "title": "晶圓代工全球市佔9成是台積電！研調估2026年營收狂飆44%",
-          "source": "PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWxWQ2FVanJiMEc4VTJmd3hGQVdlNXV5aHNYWnJPOWRiUWhMbEtaVkpwQUViYjdnRUhSMGV4TlZPa2NZNW9XaUhkVFcyb2Y1SV9RdWZjMnNDTDFlRU0wVER4clp0Q0dWd3plQTFLaGRsSDlxVzdrV3Y0R3pSaHZBVDM4US14S0EwRVd1Vw?oc=5",
-          "published_at": "2026-12-31T18:03:17+08:00",
-          "published_ts": 1798711397
-        },
-        {
-          "title": "【美股快訊】半導體股恐再跌15%？2027年產業銷售仍看增40%，美銀為何示警？-莫紹晉",
-          "source": "CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12ZXRuYVlGSWlqNUtGMFRUR3N4U1RTS2pEX1BnQkV1YWpEWFd0WG9pb2Itbjd6eGVYb0RUZDl1S0EtUnVzWkw3Q0FfQkwzbTBnbENseVRZeXNhWUlRM0g5cHR4NUpyRk0wQW5URFpvaUJXLVhpUEwycms5UQ?oc=5",
-          "published_at": "2026-12-31T18:02:13+08:00",
-          "published_ts": 1798711333
-        },
-        {
-          "title": "CYWu專欄｜超高齡社會下的AI城鄉發展：從數位平權、成人教育到民間協力",
-          "source": "vocus",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9INzl0RTdsaXB6RWt1aS12QWEzQ1kyWGxoUEY3QUdwbjhGcHEwdGZubEFyb0JIeEF5cGRFd3hGdG5fLWFELWJCNGlnSjRmWXZodndkZHVQaVFrYlhnNUHSAWNBVV95cUxNMTZINDFlQThkam9UcTVXTXBnRHhrVDVraVFrOVl6MHg1dnJOREhMVTh6X3J0bEQ3QkVFUUtBYmgyblhjU3FiX3FKT09UaU5lcEtxelctMEQxMVpsZjlGRnBLMlU?oc=5",
-          "published_at": "2026-12-31T18:01:43+08:00",
-          "published_ts": 1798711303
         }
       ],
       "error": null
@@ -448,6 +448,62 @@
       "name": "財經產業",
       "items": [
         {
+          "title": "央行鬆綁房市管制仍難解資金荒？專家喻「乾涸水庫」：上游閘門不開 水龍頭扭再大也沒水",
+          "source": "台灣好新聞",
+          "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPVGYycjZZNmJFVVo2MkZfSEVtcWk5bjAyNVVZNHlMX0dJcXBpSDhoZE5Cck1fMzdyMEw0aDR5cXVFem1yeFZPaVVwNUdLSGd5eGNReE1VQVZYbFhYWmhnZ1dnUWR1el9nZVlhci02QnVHVkpDNmhZLWc3YUhtbW42M3NTUGE4OEJmNkw1aVlvT2l6dW04Wm1kX3ZvYlpqTl9VRThuenozbFE1YTBOWHM3N0U4TkJaWEhQWnZ3cTNkM1VrQTc1YVZwNWtzR29DWXNWMDNad2o2VEtZbWZMRUtfSk8yaWNMNGFJRGNGV2lzVGdKakpPalIyVU5nSHowRWZERXpOT3M2RW1ROGxTb2VTT0FaODcxcGpKcmFmNlBoMjFvSmtScWxlTzFMSFliclgzLUN5bVQ0QldLUHJDTmE5QkQydFJpeHFkTU03YU4zTlRwdG1RZ1B0TTRSX0s1Z2VZcmRBaFpiV09RVmE4enh1WXJJQkxBZ3BEamJDVXlwX21xUG5nR0o2RzhhaFVBcThfSDlfenVBNTJfTGozUXB3MWZUVUZweU1hNWlPRzVsSzRtNTJ4RE44N0pjODZhcXhkMzJZRWVianlaZmlOTDR2X1NNMnVjdDgyeUxUS1ZiZTdaRkItMnVTZExNaDVOTDBweC1TMDlDSWVFb3RwM0hEMFpuTzhXUFVCZ2xLRExUSjFrMVZKQ05ZQ1VLWXpkXzFRZ2UwV3k1Mm0xYWNWUEhwM01n?oc=5",
+          "published_at": "2026-12-31T19:37:30+08:00",
+          "published_ts": 1798717050
+        },
+        {
+          "title": "股市熱絡推動券商增資 17家券商增資規模達744億元創新高",
+          "source": "UDN",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RNkhvQl9wMDVZV2VQcU16MFNjMmxGa0NuaGJkYUFjRnJ5Vll3aHVVSURKNGZTNmdKUXA2MEpTTGVmTGd1T3BZZURXeTF5ZERL0gFWQVVfeXFMTjRTMXB0WTIxY3p5NDFkc3NSSU8zYXczZzN4dVJfbUM5U2EzV1hDUHl3bjZhWXdlN3FPVGhNb04zUUtYUGwzYWtvNXhJMkVGWlZCb1U0bmc?oc=5",
+          "published_at": "2026-12-31T19:25:03+08:00",
+          "published_ts": 1798716303
+        },
+        {
+          "title": "2026股市：極度擁擠、劇烈清算，最後跑出一個大贏家！",
+          "source": "TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSEdCMlE3QlJabkc5R3l0RTQ4YUtrQ0NvQjZnRHJwU2p4WEMxcDU1SnlJS0FxZXZSSlZDWnVvaEJWa3ljNlZXNGUwLVY5N1BESHBCanZ5WFZfUkhqcjVEcUJfeUZDRzNSTWc?oc=5",
+          "published_at": "2026-12-31T19:24:51+08:00",
+          "published_ts": 1798716291
+        },
+        {
+          "title": "中東局勢升溫國際油價大漲 全球股市年終封關震盪整理",
+          "source": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUM1VaT2JVWHpIX3A2V2dzd3RMME9qRUZvMEY0ZXc4TDJXeS1qRlN0bW1SSWVoV0phdnlRNjloMkc4UjcxUEdBaU10a1VSdWtNRVFXSlZSVW1BZ25oVlJsYQ?oc=5",
+          "published_at": "2026-12-31T19:16:49+08:00",
+          "published_ts": 1798715809
+        },
+        {
+          "title": "2026年貨幣政策框架轉型：重塑利率之錨",
+          "source": "鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGdk93OHEtRTU5RVM0WnBRS0NBNnozZ2YyQ2NzMkREbE9XSmZ4dWdzQTBNU3ptYmxkUlhGUlZDQmZYWDZ4N2I1MUJjZlJkUlk?oc=5",
+          "published_at": "2026-12-31T19:00:10+08:00",
+          "published_ts": 1798714810
+        },
+        {
+          "title": "2317 鴻海 - 2027年鴻海加油啊！ - 股市爆料同學會",
+          "source": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BNXNLS0VhY1RuakRWaGVBT0wtR2RtNHRoOG5Tazc1aktTZlRTekh5NldxcHk4ZGMydFhLVkRUekNoRFdVSnc3Y3d5NkpZdXgtbFYzQkhoODc?oc=5",
+          "published_at": "2026-12-31T18:42:10+08:00",
+          "published_ts": 1798713730
+        },
+        {
+          "title": "2603 長榮 - 2026長榮海運年終獎金公佈了- 股市爆料同學會",
+          "source": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DblFyTlB0a2Y0SmJjeXZtMDZiTGFHQ1RfZVRQZmFEcjF3WDNLN2d0clBQN0pRd3FrQ1VYb05FN3lraHlTSkVfbUFMdkFoWDloaDlCTkZHMGY?oc=5",
+          "published_at": "2026-12-31T18:38:14+08:00",
+          "published_ts": 1798713494
+        },
+        {
+          "title": "ONON On - European stocks set for fourth straight annual gain - 股市爆料同學會",
+          "source": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1TjQ0YzRkdDdnTUViMDIzdUloV0tOQXlhN0dMbXM3eFFONnUzeFJ6SlBpbXRRbUk1UmpzUTVPQmpHSjIxeXVLcDd5T09qQ0ZmWTcyZE1EZk4?oc=5",
+          "published_at": "2026-12-31T18:30:29+08:00",
+          "published_ts": 1798713029
+        },
+        {
           "title": "中國與香港股市2026封關慘兮兮 各大跌逾10%",
           "source": "太報 TaiSounds",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaNkFQaTBTa0NBMnd1aUVPempxS3lFTnhoYUlFM2pVcHJUck90cTFrWUZ4bGhEMWVOSHIzUGNqNTQzZklxNWtlbS1PT2szck1OSUtTejlvU2RCTWo1?oc=5",
@@ -455,11 +511,11 @@
           "published_ts": 1798712764
         },
         {
-          "title": "地緣政治與AI疑慮環伺…亞股2026年封關中港台日韓表現不一| 全球財經| 全球",
-          "source": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11ZEV6TVIyaVh5UUZESVBrbUkwckl5dGdQVmhUM293cUdXMnptcm5PRFhMeGRla3VnR0lwbHpTMXBUT21FSWpVaGI2NGM2OTFu?oc=5",
-          "published_at": "2026-12-31T18:25:48+08:00",
-          "published_ts": 1798712748
+          "title": "犀利剖析經濟議題馬凱一生為台灣經濟發聲| 金融",
+          "source": "非凡新聞台",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRENUTi1CX0Q5RWp4eWNBRWhQUGlZV19sUmpyanFhczVINThNRHlxbGJsMEkzWklrMXFjTk93UXprMldueENQVzd2LXJieUdkZjBfWDdFbWRYSC14?oc=5",
+          "published_at": "2026-12-31T18:14:48+08:00",
+          "published_ts": 1798712088
         },
         {
           "title": "台灣地勤人員招募困境 知情人士曝「新進基層年薪」",
@@ -469,6 +525,13 @@
           "published_ts": 1798711981
         },
         {
+          "title": "光寶科(2301) 個股概覽 | 個股 - 股市",
+          "source": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BbHluNTFPa1FyUl9VNDB0aV9JQmNjR1l3cVF6U09ZRzBpY1h0dU50dXRoNGNsVXdHV0RWRnNsQV84akJBOFRURXlObkhUakd1SEQw?oc=5",
+          "published_at": "2026-12-31T18:12:07+08:00",
+          "published_ts": 1798711927
+        },
+        {
           "title": "2603 長榮 - 2026/12/31 00991A今日操作明細- 股市爆料同學會",
           "source": "CMoney",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EMldfQXNwdDF4cmUzZndhaE85bldhWEVIcE9QaHBtdUx3ZUNKNkk3NmVpVHpyQThaanE0anlKSDZlSlU0ZXVBNEtkbnJmemVIelV3TUZacmw?oc=5",
@@ -476,18 +539,18 @@
           "published_ts": 1798711888
         },
         {
-          "title": "犀利剖析經濟議題馬凱一生為台灣經濟發聲| 金融",
-          "source": "非凡新聞台",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyRENUTi1CX0Q5RWp4eWNBRWhQUGlZV19sUmpyanFhczVINThNRHlxbGJsMEkzWklrMXFjTk93UXprMldueENQVzd2LXJieUdkZjBfWDdFbWRYSC14?oc=5",
-          "published_at": "2026-12-31T18:07:30+08:00",
-          "published_ts": 1798711650
-        },
-        {
           "title": "2330 台積電 - 2026/12/31 00406A今日操作明細- 股市爆料同學會",
           "source": "CMoney",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB5OFJqSmRHVkJYTzhJU0xOVlBDb0J3S3hzR2ExMFVHLTQzUnNNcGtuV0V1VGRwYld0eDIyUkFSVEtUMWxCRElyN1VZMWRtU3Nvd1ZKZHQtMWU?oc=5",
           "published_at": "2026-12-31T18:07:27+08:00",
           "published_ts": 1798711647
+        },
+        {
+          "title": "中美晶(5483) 個股概覽 | 個股 - 股市",
+          "source": "CMoney",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZGNkTXVibjB4R1did3dWZTZRaHB4anltTV9HWmUxLUhrZzNqWmgycGIyV3o4Y3VpNXdZQzBzSUJybDI5Mm1BdV9yMHliY1dkRVp3?oc=5",
+          "published_at": "2026-12-31T17:56:51+08:00",
+          "published_ts": 1798711011
         },
         {
           "title": "歐洲股市連四年收紅 表現再度超越美股標普指數",
@@ -523,69 +586,6 @@
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtRFlkcWJTblJiYW82TWtBVEtBOE8xS09wQjNDSE9ZWlRDZFFNSWYxUnRObGxxM0U2bjRLT3FXYTcyN0pJei1feUgxZmN4X1ZFNTZNbzJFNS0?oc=5",
           "published_at": "2026-12-31T17:38:20+08:00",
           "published_ts": 1798709900
-        },
-        {
-          "title": "雙鴻(3324) 個股概覽 | 個股 - 股市",
-          "source": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83V2haRldfZ1JUQWx2VXZtR2ZMQ1VfaGtpbjhXcWUzSGtoTkZHOWhuYUNaZ2hkYkJEb1hNekF1NFJKeGRmTGJFa1ZIV3hkd2c4azQ0?oc=5",
-          "published_at": "2026-12-31T17:38:13+08:00",
-          "published_ts": 1798709893
-        },
-        {
-          "title": "2308 台達電- 2027/01/04 週一開紅盤- 股市爆料同學會",
-          "source": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1wTGRTbE9PNDhOTVU3Q2RoUWVtOUNlRUNESVloMm1RQWdpYmNSYWpsRzNneEpacXNfSl9JVmpSZUt0WHU0TkR4M081WEJNc0JNaXBQaV9NUjE?oc=5",
-          "published_at": "2026-12-31T17:36:40+08:00",
-          "published_ts": 1798709800
-        },
-        {
-          "title": "股市太熱券商缺錢？2026年券商狂籌744億元創史上新高",
-          "source": "Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOZ096cm4wSDFjaHFGcngzQ1VWa3RxYjQwRU96SEQ0RGctLUhxZFFzdVpva2M5Q2liTi0wRlJkSjloeDRFNVUtVnZYa20zTFpyNm4ySVA0TVVLT2g1eUhKWU1PSVRNQkVPckQ4NlJaZWdoUVNEUzM5VS1ORGNkeVI5bG5DcHRyR2xVT1VybmYzMDBWTklFY2JQcjFoZGxVQ0s2WFNENUYtU01pdElQUUc3SWJiaGh6UzIzSnpIbFhEc0NsaElTVE9wbmxINjQ0MEJnRmdTNWJvVU9pWG1LYnV6bFVGSVdRMUFzQzVuMEF6NU04VFVkd01BdVJjRHlOeXFlUURaa3FWSjNYU3hqcVpra2lQZjYtZW5vNXRadXFLTlNtaVR5UmtuRFMtT0RaRmZkQ3FDYUt6QTFaYkRSTVZhWWhIa0JCUVRUTTZsal9DTzg5bDZhTFd4S215eUhDUjdR?oc=5",
-          "published_at": "2026-12-31T17:35:38+08:00",
-          "published_ts": 1798709738
-        },
-        {
-          "title": "00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題",
-          "source": "永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMXVRLTkyclpOZ0FQaGxTOEtYNkhzLVpuZHE5T1V6ZExtWEczTWlwNnVTQ1FmVzlPV2RhNk1oNjV0RUNwZVNpOWZiVXM2RjNZVm5QSHAwVnpzYWl0QTVCWi1xbUJTdUVON2xGOTFjQTh4NUpZY1dLY0lMRE04T0dSZmdRRUhsdzJ2Um5DWVVaRnlvZ3Z5OG1zc19WaEM1RGExb3FKZWdPTGIwa09tWVpqSW93blVXSGZmV0RLZVRTR0VLQ1lURm5fTURFN0hXNlJFMThvV3c0b0JkVUpQUnRSNmZvZlRaTDAzUWU4UVFzaHhjbzJGVTdVR1dUNEhUallqeVRQejlUYUR2ajFrMkJMQ0k5Uk1DcjFvQ2lsREh1MWxEcFQ2U250R3M1ZlotMTE4X0llNkpkcjVjU29XbVZEb25iWW9NWk8xYl9IN3NLYnkzMXlhSlBWSjlOWlRFSFBSbThFdVdqVU9qVUtPRDhBUUc3N3RUeDZpMjJBZWlzeTB6OFZqemtBUWhBeFUtbEtreUhEaEg2YUFrN1pmSlNWVW1CY1JycVNBVkRzZFdZaHlHcjFpSDh3aWF3?oc=5",
-          "published_at": "2026-12-31T17:29:11+08:00",
-          "published_ts": 1798709351
-        },
-        {
-          "title": "2027股市三大變革！零股交易加速5倍 違約紀錄留5年",
-          "source": "Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQdjVYdkpjeWJVRVpvZk1xUlBqMXN0MEtqWU1KVUtoVldZek5zNmNxcHpEZmQ5VzI2UXdsUUVtU1dEZVB6WWZEZDJVWEwzSk14TGJBOXdrRjRmZHVNZVlHVUdPTUVVeUdXSE5kMTZ3OWF0LW51NkZfUzJFNEV1NWVEbnJ2cWZTZl94UmNsVHE5VmJ0Z3g5aWNwRVNra2loUVVYOTBWM3dRNVBmYW1DN0drd3p3WXBXU1U1dmU4cVM4b1BSNkhzemJKVVUzd3NOUThTY0dqTnk5TUtCbjdYYXhITWF1eXhreC02RThqWElOT19nbldac2xaTzJKQjItZlN0UTE0aW1XQl9WWElTYTN6aVNXMlNXQnh0QWVvUzVJM0VVOWw4UHh4YlB5Y2ZNeXFRRzBIeG53SUIwV09RMDdpVHo1cnJTQm9uc2ZHNDRXelNFaFN6?oc=5",
-          "published_at": "2026-12-31T17:21:35+08:00",
-          "published_ts": 1798708895
-        },
-        {
-          "title": "光環代工業務動能強勁 法人點讚",
-          "source": "UDN",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6bVJOeW9QcHpSeGN5R3I3Y0dsRHotODJIam5VV0MxcHJPcXJBazlMQVA4Zm41MHd5X1pKaHk2Z3owVHVnYWdyc0pYNEpIUHo5czJ0Y0dIeUVuaGhpRDNnSXRRLWYzWXk0UktfRmNRQUE4UdIBVkFVX3lxTE9oWDdrOWJpSlhUUjhtZUwyN21rSWJwa0pPaVQtVjBGQXZ5SHBQZWloMEtCckRfMWZsZXN2d2E4X3o3a1lCS1N2bXBNMmU4QWpGVmVrUE1B?oc=5",
-          "published_at": "2026-12-31T17:17:35+08:00",
-          "published_ts": 1798708655
-        },
-        {
-          "title": "澳股連四年收紅，2026年漲3.2% 能源股飆近32%撐盤、金融股僅漲0.7%",
-          "source": "優分析 UAnalyze",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tNkdIOHg0OWo2cUFGMmkxVUE1WFlLd3dtSkJjX1dWUXd1X2FaT2lBaE84OGI4NjYxcERLQmRsXzJRTkRVSndnTWNUOHNRajd4MVlYckpB?oc=5",
-          "published_at": "2026-12-31T17:11:12+08:00",
-          "published_ts": 1798708272
-        },
-        {
-          "title": "2308 台達電- AI算力成本持續攀升！ - 股市爆料同學會",
-          "source": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56ZjQ1TkF3UkdWT1VYTTNCY1RQVTgyRTJ2TUpBMWhHV19xYnRsM2FROWw5ekZaN2ppY2xSWTQyRVNja3Y4QW9aQUEtNmxOY3p5VlhTbkxJZzg?oc=5",
-          "published_at": "2026-12-31T17:10:36+08:00",
-          "published_ts": 1798708236
-        },
-        {
-          "title": "華新(1605) 個股概覽 | 個股 - 股市",
-          "source": "CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zb2FPTGoyYW91YXZsaEFSZnBCRGZ4M2NITkF6QzJFVVl0ZTRydEtMa2ZrUEdwdDZEb0dVVTRCakYwYnI0cEpTcTJYdUZRdndMdWgw?oc=5",
-          "published_at": "2026-12-31T17:10:33+08:00",
-          "published_ts": 1798708233
         }
       ],
       "error": null
@@ -598,8 +598,22 @@
           "title": "沈伯洋挑戰1分鐘吃完12顆葡萄 網笑:怕他拿出東泉",
           "source": "Yahoo新聞",
           "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNOVpoWHE1RGVfX0dCNTNNNW1IQTd5NkxyN28yRU9DeXNiem9UY0t2ektJcXp5WjFCQXJfYjFHR3o3TXYzcVRSUmZabXBKazU3YmFtNVZWLXdYa2NQcUZvcXhzS2I4anozUlhmaEF6WDk1WjRmS0I3SzJrWUNaRldoWHV2NzA4WkVZbDM3WFExbllXdXVwSzdYUlFMV0JJYXVpQ1RXSUhvTmZhQ0dWWWh6aXZQZU1vV1pnOUV3dGxMUERUMTJBWjNBTnJfOEMxcmxoUERncnJJN3NuNGlHcGtuaUdWMDV3RGJTbVk2NjEtRlB5bEl4NHNPZ25GZzEtNG5qLTljbjl5YXp3QUYtYldtaVFPY08zRWcyYURtWXlJdE0wTDFaVEphQ0lHdmJGWDA3UDNzdkdvQkV6Wm5iTWlZQk5XWVFjUFNaeVE?oc=5",
-          "published_at": "2026-12-31T18:43:03+08:00",
-          "published_ts": 1798713783
+          "published_at": "2026-12-31T19:07:03+08:00",
+          "published_ts": 1798715223
+        },
+        {
+          "title": "兼職、失言連環爆 沈伯洋選後陷入雙重風波",
+          "source": "壹傳媒",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KaEk1bm51NENoYUYxQkwwRzNHSzB6anlJRFgwbU96VEVEVkZJbW9ZWlRZWkttbVdZalFZTmdEZ0tXSXFWRmxiNjFCQXVURXpwYmhTOFBoaHRkVUU?oc=5",
+          "published_at": "2026-12-31T18:58:22+08:00",
+          "published_ts": 1798714702
+        },
+        {
+          "title": "沈伯洋挑戰1分鐘吃完12顆葡萄 網笑:怕他拿出東泉－民視新聞",
+          "source": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FN0hDdkJyenJDNV9lZFlFWW1VZGVWX05vNWFMakNoN29mSDlaQTQ4WEhFMUVoa1BtSy1xV0Q0ZFh6N1FnMHJONE9lbGJHX2JPUl9FMXpSNUpmTVBjWXEwMlN3eVFZWUU?oc=5",
+          "published_at": "2026-12-31T18:44:22+08:00",
+          "published_ts": 1798713862
         },
         {
           "title": "沈伯洋吃葡萄挑戰被酸「簡單」？王義川預告找他做「這事」！",
@@ -621,13 +635,6 @@
           "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPOWVCTnRWei1TRElPRE1FZHVhZG5kVDBfbzFsMzVaNWxkQTVrektwNFZON05pLXp5S3VRSWhSOHNjX21VanlPZG1zU2p5MWlucnMzSy1hbHRMNmxEVFVYbXd0cUNocTNNdUxlQ29UWlZoT25NYlR0NThJenFkRk9kLVZacDgtaUtHZWJucDYwUTg3ZG5lc1puYnhsUnFfQU1BN29KREhkSFoxb0Z5azBmX3ByNlZkaklESmxjek9EMmE1WlNsWk9nMDZUbWFodEUwdVpZMmtfMnV0aXdNdnpOMmxIY0RWSDF5eFBWSFdOSlUyRU1HSzF6MDhKTndPbTdGMmZlckljd0NKOVBleTFVX003bzVMemlJWGVlVkpSa0RjUkE3OG9BSEdCYzQzRmF5RXZ5SkhGLU5pMkNyOWFVaVJYZzd3ajhIX1E?oc=5",
           "published_at": "2026-12-31T17:42:50+08:00",
           "published_ts": 1798710170
-        },
-        {
-          "title": "再當「俊男美女」組？賈董跨年同台蔣萬安機率高",
-          "source": "東森新聞",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uSVhha3RrdDNnaXFiYl9heG1FOUZUS2F4QWpCZ0ZWSFc3OTlhbUNQVW5qLXRUQUJDUFdacnhybDIyQjNQc0F1S3NodGx6S0RHZUdsUWZGTQ?oc=5",
-          "published_at": "2026-12-31T17:36:00+08:00",
-          "published_ts": 1798709760
         },
         {
           "title": "綠立委補選再現「洋流」熱潮？陳又新預言：沈伯洋效益會比想像中更大",
@@ -673,10 +680,10 @@
         },
         {
           "title": "挑戰1分鐘吃12顆葡萄！沈伯洋笑「吃的挑戰都喜歡」再揭跨年重要任務",
-          "source": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPXzNiUFFvYUVzYkhCX3RxT3QwTmtEN3ctMl9iUFA3VEJSelYyb210Mkk1dWFYNVI3SFdwcEFaLTRkd3M0SjVpVkxON3piMF84LTB2TDhYazF4N3kyeU5rSjF2NEJzY2w3VFhPb1pITWdWNkRLelB4bjlGWDg5aVlsT3diN3BLWmFKZ1FFeURBVVV3WW51ZDF0WDMtcFY5eWFCVFFmSS1OZDRDNmd1Yi1XZUx4S3NUUGhGZWxJblNqZ1NRUTU4eHpiLUVmUUNtYVhfcURRajR1ZWJhSk9NdmUtWkdpLWs2Rk5NaXEyb1RvbWxfeS1lS185T3NWZ0F5WEdEd2dHRjdFVTctMFhrbHJOaUYwQk1rWFZtekVqZnJSbGF5eG5HeXZSM2FiNjRvblFaSFA4Wk5zV3BRUGdGNjZyMjM0U0FuTFBKVkxqb1E0Y1NvRFVBeXZBWmN0NHNZQ3E4TGVCeG1vY2RBbkFITGs3elU3aXJrc0JSai1zMU0zX3JWS2FIdGlsUDVGaldsSWdaTzEwdXhYMjc0OWpkd0Y0?oc=5",
-          "published_at": "2026-12-31T16:11:00+08:00",
-          "published_ts": 1798704660
+          "source": "三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56UWxnb0M1UTdvVUt0Z3AxYmExM29zRE10dTZNRW9jaGxmbF9URHhQTUsyVzViZ01uVkhmdXR6aWc3NmR3S2RjRtIBTEFVX3lxTE90Qy1nNlJIWUxXYXo3bGJQd3Mzc1lRMDJtWXluMmRaOFVlTkNaWDBfNmpma0M0VURXSmt1bVFfOFRwOElzRTBXcFhhOE0?oc=5",
+          "published_at": "2026-12-31T16:06:00+08:00",
+          "published_ts": 1798704360
         },
         {
           "title": "討論牆 | 年度風雲人物4／2019年記者直擊沈伯洋首度遭恐嚇 中國持續威脅他因「3個字」槓到底",
@@ -708,8 +715,8 @@
         },
         {
           "title": "沈伯洋奪聲量最旺政治人物！專家揭關鍵是「這件事」",
-          "source": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQb0t2Qkt5LURfUVhkbTlnbk81SjQ4aHUxcVlybmxXc0c1azhuLU5tTFRBbmVHNVBQdTdvWUJyQjBfTGV1QVFYWnU4WUFKNGY2TWxSb2w4T0NHRlVzWVloUmhKUGR4eGxPeFV5NEJIN0FnLXROemJXanlTcTVOc0szRXVFRzJmcWZ6dE45WDdFWUpIV0xRY3ZVRVJlM1FXRFNWTk9ERnVvLW1CajdwcU9mcl95V21aaXhibXBDRC00RnNMckN1UnBRbDh5aGoyY3J1N0JENlZNTlF6YUMxLUlrQnN4S2k0ZW1mbFlGeDFoVVZ2YUhBUnBvR1p3TFk0dmdndFYwQmxxd2c1RzEtQTRxM2FyYjNySWFJaFJ0NG40Mmx4VDhkVjhtSnNYbFRtUWltS3BKZEFYdE1PSjBnZmNRMkJyNXhJMUVNMjd2LTBkRHowQQ?oc=5",
+          "source": "民視新聞網",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pQjlnUTg1RGJWMm1IZW1NbWxZMEQySEZjWlpnTWZ4ZUFLZ05FNnQ4MlE3bFFPaG9Sc3p6Uk9HaERaWWs1MTVTWU9CSG1LanhocVo1TzJySHJxNlR1a1BNaA?oc=5",
           "published_at": "2026-12-31T15:31:10+08:00",
           "published_ts": 1798702270
         },
@@ -721,18 +728,11 @@
           "published_ts": 1798702020
         },
         {
-          "title": "蔣萬安遭質疑搞政治欺敵戰！陳沂開嗆周玉蔻 | NOWNEWS今日新聞",
+          "title": "討論牆 | 沈伯洋突拋「跨年大挑戰」網猛找「這1瓶」：好害怕",
           "source": "LINE TODAY",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zQkJ5bDg0M3g3M1hsTUk0NllKMHBjaGRUMkdlM2pVOEE5dm9GREFKUVNkb1NDN1ZzMFRYRUNGek9Ucl9lM1V1T25mN3RwdTFTZHNsV0RB?oc=5",
-          "published_at": "2026-12-31T15:02:54+08:00",
-          "published_ts": 1798700574
-        },
-        {
-          "title": "不是盧秀燕、蔣萬安！12月聲量榜首是他 學者點出「選票落差」關鍵：粉絲能一直表態",
-          "source": "Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPNVdUdlNzVHY0RGdYc29YM3U1THJzY0U1MUtiaXVuaTdEalNWRGt2LUtBMkNqNG55UVJYTWp2QU1SM2cteFNIb1M5TU1ZNzVFeFZGZUI0TEdBejdiYm1zVWpTOVRCUjIxLTVwY0luQ2xzYlRVdmQ2VzNGNlprUGp3N0hXM3VzZ19VSnFydktCc2tqV2RaS3JSRkVwSTY2eEx6b25DaE83NDhDRHFjdkR6WDNwYmIzaE5VRnhrUWZDb0JsYkg3VUdBcDFPaU53Z2dzdFdTRHpnQS1qQWkyTkozVmotYndzck41d3RJcE5xLVhFcnB1eW5abkVyYXlfOGVKckpVUllhRUd5X2F2V3lsaGJoQ3JhaGJMQS1ZUXFiU1RFRGR0dEtWWHQ3RnRDVUdOc3NGUFNKeWxYamRWZmpjc0hZQ0g0LXFRX21jUnF0bG1iRXpFWUpoSF9tZWlLZFVkdk1XUHVlTDl4bXlwMWh3?oc=5",
-          "published_at": "2026-12-31T14:23:48+08:00",
-          "published_ts": 1798698228
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xVHJNVFpvVGJJczF1Wnc0eXJrQTR4NFBnY3c4OC1sUWNuQ3hEZmhKMVFuNnpyaDhQcTdUM21qQkdzUEVLVE9hMTI1Mm1peW8wajMxdmd5UE5naTdVQ3YzSmxDNVQ?oc=5",
+          "published_at": "2026-12-31T15:10:17+08:00",
+          "published_ts": 1798701017
         }
       ],
       "error": null
